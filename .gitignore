@@ -1,0 +1,4 @@
+containerlite
+rootfs/
+benchmark_results.csv
+*.test
